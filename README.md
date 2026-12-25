@@ -4,7 +4,7 @@
 
 ## 快速开始
 
-从 GitHub 克隆后，请在 [Releases](https://github.com/littleVangohn/AI_Text_Detector/releases/tag/runtime-v1) 下载运行资源并解压到项目根目录。AI 检测需要 `finetuned.zip`，查重需要 `base.zip` 和 `db.zip`。解压后应有 `models/finetuned/`、`models/base/` 和 `similarity/db/`。示例文档和个人检测结果未纳入仓库，请将命令中的文件名换成自己的文档。
+公开仓库提供源码和评测说明。运行 AI 检测需另备微调模型和校准参数，放在 `models/finetuned/`。查重需要 `models/base/granite-embedding-311m-multilingual-r2/` 和 `similarity/db/` 中的参考库与索引。以上资源、示例文档和个人检测明细未随源码发布。下方目录结构描述完整的本地环境，请将命令中的文件名换成自己的文档。
 
 在 Windows 上安装依赖并构建网页前端：
 
