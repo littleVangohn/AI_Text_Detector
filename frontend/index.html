@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/logo.svg"><title>TextFlag · 文本检测</title><link rel="stylesheet" href="/style.css">
+<header><nav><a href="./" class="brand"><img src="/logo.svg" alt="">TextFlag</a>
+<button class="active" id="home">文本检测</button><button id="historyBtn">检测记录</button>
+<button id="help"><i data-lucide="circle-question-mark"></i>使用帮助</button></nav></header>
+<div class="lights"></div><main><div class="intro"><h1>AI 写作检测与查重</h1><p>上传文档或粘贴文本，一键获取双项检测报告</p></div>
+<section><div class="friend"></div><div class="tree"></div>
+<article class="input"><div class="tabs"><button class="active" id="upload"><i data-lucide="file-up"></i>上传文件</button><button id="paste"><i data-lucide="text-cursor-input"></i>粘贴文本</button></div>
+<input type="file" hidden id="file" accept=".txt,.pdf,.docx">
+<button id="drop"><div class="gift"></div><strong>拖拽文件到此处，或<span>点击上传</span></strong><p>支持 DOCX、PDF、TXT，文件大小不超过 20 MB</p></button>
+<div id="editor" hidden><textarea placeholder="在这里粘贴或输入需要检测的中英文文本…"></textarea><div><span id="count">0 字符</span><button id="clear">清空</button></div></div>
+<div class="options"><b>检测项目</b><label><input type="checkbox" id="ai" checked>AI 写作检测</label><label><input type="checkbox" id="sim" checked>文本查重</label></div>
+<button class="primary" id="run"><i data-lucide="scan-line"></i><span>开始检测</span></button></article>
+<article class="result"><div class="heading"><i data-lucide="chart-no-axes-column"></i><h2>检测结果</h2><em id="badge">示例数据</em></div>
+<div id="metrics"></div>
+<button id="download"><i data-lucide="download"></i><span>下载示例报告</span><b>PDF</b></button></article>
+</section>
+<footer><i data-lucide="shield-check"></i> 文档由检测服务器处理　·　检测结果仅供参考</footer>
+</main><dialog><div class="heading"><h2></h2><button id="close" aria-label="关闭"><i data-lucide="x"></i></button></div><div id="body"></div></dialog>
+<div role="status" hidden id="toast"></div><script>window.TEXTFLAG_API_BASE='';</script><script type="module" src="/main.js"></script></html>
+
+

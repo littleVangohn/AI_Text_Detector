@@ -1,0 +1,82 @@
+﻿@import "@fontsource/nunito/latin-900.css";
+*{box-sizing:border-box}
+:root{--ink:#302721;--red:#ed4938;--green:#358866;--yellow:#ffda67;--line:2.4px solid var(--ink)}
+body{margin:0;background:#fff9eb;background-image:linear-gradient(#ecbc6520 1px,transparent 1px),linear-gradient(90deg,#ecbc6520 1px,transparent 1px);background-size:26px 26px;color:var(--ink);font:15px "Microsoft YaHei",sans-serif}
+button,a,label{cursor:pointer;color:inherit;text-decoration:none}
+button{font:inherit;border:0;background:none;padding:0;font-weight:bold;transition:transform .15s,background-color .15s}
+button:hover{transform:translateY(-2px)}
+button:active{transform:translateY(1px)}
+button:disabled{cursor:wait;opacity:.65}
+[hidden]{display:none!important}
+header{background:#fffef9;border-bottom:var(--line)}
+nav,.brand,button,.heading,.tabs,.options,label,footer,.row{display:flex;align-items:center;gap:9px}
+nav{max-width:1200px;padding:0 36px;height:76px;margin:auto;gap:22px}
+.brand{font:900 29px Nunito;letter-spacing:-1px;margin-right:30px}
+.brand img{height:47px;transform:rotate(-8deg)}
+nav button{padding:9px 18px;border:2px solid transparent;border-radius:40px}
+nav .active{background:var(--yellow);border-color:var(--ink)}
+#help{margin-left:auto;padding-right:0}
+svg{width:20px;height:20px;stroke-width:2.3}
+.lights:before,.lights:after{content:"";position:absolute;background:url(/string.svg) left top/contain no-repeat;width:min(27vw,420px);aspect-ratio:4}
+.lights:after{right:0;transform:scaleX(-1)}
+main{width:min(1030px,92%);margin:auto}
+.intro{text-align:center;margin:clamp(34px,5.6vh,68px) 0 38px}
+h1{font:900 38px Nunito,"Microsoft YaHei",sans-serif;margin:0;letter-spacing:1px}
+h1:before,h1:after,.gift:before,.gift:after{content:"✦";display:inline-block;color:#ffca39;-webkit-text-stroke:1.6px var(--ink);margin:0 17px;font-size:30px;transform:rotate(12deg)}
+h1:after{transform:rotate(-12deg)}
+p{margin:9px 0 0;color:#75685e;line-height:1.65}
+section{display:grid;grid-template-columns:1.34fr 1fr;gap:26px;position:relative}
+.friend,.tree{position:absolute;z-index:-1;background:center/cover;mix-blend-mode:multiply;width:164px;height:164px;bottom:calc(100% - 40px)}
+.friend{left:21px;background-image:url(/rabbit.jpg);transform:rotate(-12deg)}
+.tree{right:30px;background-image:url(/tree.jpg);width:178px;height:178px;bottom:calc(100% - 45px)}
+article,dialog{background:white;border:var(--line);border-radius:25px;box-shadow:4px 5px var(--ink);padding:0 28px 28px;min-width:0;display:flex;flex-direction:column}
+.tabs,.heading{height:72px;gap:30px;border-bottom:2px solid #eee9e2}
+.tabs button{height:100%;font-size:17px;color:#83796f;position:relative}
+.tabs .active{color:var(--ink)}
+.tabs .active:after{content:'';position:absolute;bottom:-2px;width:100%;height:4px;background:var(--red);border-radius:4px}
+#drop,#editor{margin-top:24px;flex:1;min-height:245px;border:2px dashed #cfac83;border-radius:18px;background:#fffbf2;justify-content:center;flex-direction:column;padding:18px;gap:0}
+#drop:hover,#drop.over{background:#fff5d8;border-color:#d37936}
+.gift{width:140px;height:125px;background:url(/winter.png) 9px -117px/215px auto no-repeat;mix-blend-mode:multiply;position:relative;margin-bottom:10px}
+.gift:before,.gift:after{position:absolute;left:-36px;top:40%;font-size:23px}
+.gift:after{left:auto;right:-28px;top:11%;font-size:18px}
+#drop strong{font-size:17px;overflow-wrap:anywhere;max-width:100%}
+#drop span{color:#e6402d}
+#drop p{font-size:13px;font-weight:400}
+.options{gap:25px;height:75px}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--red);margin:0}
+.primary,#download{border:var(--line);box-shadow:0 3px var(--ink);height:52px;border-radius:15px;justify-content:center;font-size:17px}
+.primary{background:var(--red);color:white}
+#download{background:var(--yellow)}
+#download b{font:900 12px Nunito;border:1.6px solid;border-radius:5px;padding:0 4px}
+.heading{gap:9px}
+h2{font-size:19px;margin:0}
+.heading>svg{stroke-width:3;width:23px;height:23px}
+em{font:normal bold 12px "Microsoft YaHei";background:#fff3d1;border-radius:20px;padding:5px 11px;margin-left:auto;color:#875e1c}
+#metrics{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:14px 0}
+.charts{display:flex;justify-content:space-around}
+.ring{display:grid;place-items:center;position:relative;width:143px;height:143px}
+.ring svg{width:100%;height:100%;position:absolute;transform:rotate(-90deg)}
+.ring div{text-align:center;font:900 32px Nunito}
+.ring small{font-size:19px}
+.ring b{display:block;font: bold 14px "Microsoft YaHei";margin-top:1px}
+.rows{background:#faf8f3;padding:8px 17px;border-radius:14px}
+.row{height:39px;color:#665949;font-size:14px}
+.row b{margin-left:auto;color:var(--ink);font:900 17px Nunito,"Microsoft YaHei"}
+.row svg{width:17px}
+footer{justify-content:center;color:#807463;margin:32px auto;font-size:13px}
+footer svg{color:var(--green);width:17px}
+#editor{display:flex}
+textarea{flex:1;resize:none;font-family:inherit;font-size:16px;line-height:1.8;border:none;background:none;outline:none}
+#editor div{display:flex;justify-content:space-between}
+dialog:not([open]){display:none}
+dialog{width:min(460px,94vw);color:inherit;max-height:80vh;overflow:auto}
+dialog::backdrop{background:#33281e66}
+#close{margin-left:auto}
+#body{margin-top:14px;line-height:1.8;overflow-wrap:anywhere}
+#body button{padding:12px 0;text-align:left;word-break:break-all}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);color:white;background:var(--ink);padding:13px 20px;border-radius:16px;width:max-content;max-width:95vw}
+@media(max-width:1000px){article{padding:0 18px 22px}.options{gap:14px}.ring{width:125px;height:125px}.friend,.tree{width:132px;height:132px}.tree{right:5px}.friend{left:5px}}
+@media(max-width:800px){section{grid-template-columns:1fr}main{max-width:540px}.friend,.tree{display:none}nav{gap:6px;padding:0 4%;height:65px}.brand{font-size:22px;margin-right:auto;gap:4px}.brand img{height:36px}nav button{font-size:13px;padding:7px 9px}#help{font-size:0;gap:0;margin:0;padding:5px}.intro{margin:40px 0 22px}h1{font-size:26px}h1:after,h1:before{margin:0 6px;font-size:20px}.intro p{font-size:13px}.tabs,.heading{height:60px}.options{font-size:13px;justify-content:space-between;gap:4px;height:62px}label{gap:5px}#drop{padding:10px;min-height:222px;margin-top:16px}#drop strong{font-size:15px}#drop p{font-size:11px}#metrics{gap:22px;padding:22px 0}.result{scroll-margin:16px}footer{font-size:11px}}
+@media(max-width:380px){#home{display:none}.ring{width:112px;height:112px}.ring div{font-size:26px}}
+
+
