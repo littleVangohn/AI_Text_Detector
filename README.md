@@ -4,13 +4,21 @@
 
 ## 快速开始
 
-公开仓库提供源码和评测说明。运行 AI 检测需另备微调模型和校准参数，放在 `models/finetuned/`。查重需要 `models/base/granite-embedding-311m-multilingual-r2/` 和 `similarity/db/` 中的参考库与索引。以上资源、示例文档和个人检测明细未随源码发布。下方目录结构描述完整的本地环境，请将命令中的文件名换成自己的文档。
+仓库包含源码、已构建的前端、示例文档和检测报告。模型权重、分词器、校准参数、查重原文库与索引存放在 [GitHub Releases](https://github.com/littleVangohn/AI_Text_Detector/releases/tag/runtime-v2)。克隆仓库或解压源码后，在根目录运行以下命令。下载脚本只使用 Python 标准库。
 
-在 Windows 上安装依赖并构建网页前端：
+在 Windows PowerShell 中安装依赖并恢复完整运行环境（Python 3.13）：
 
 ```powershell
 py -3.13 -m venv .venv
+.venv\Scripts\python.exe download_runtime.py
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+完整下载约 1.49 GB，共 60 个分卷。脚本按 `runtime.json` 校验每卷的 SHA-256，解压至 `models/finetuned/`、`models/base/` 和 `similarity/db/`，会覆盖这些目录下的同名文件。中断后重新执行可复用已校验的分卷。成功后可删除 `cache/runtime-v2/`。只需要单项功能时可加 `--mode ai` 或 `--mode similarity`。
+
+如需修改前端，可用 Node.js 重新构建：
+
+```powershell
 npm --prefix frontend ci
 npm --prefix frontend run build
 ```
@@ -29,8 +37,8 @@ npm --prefix frontend run build
 ### 网页后端
 
 ```bash
-set PORT=8765
-set TEXTFLAG_DEVICE=cuda
+$env:PORT="8765"
+$env:TEXTFLAG_DEVICE="cuda"
 .venv\Scripts\python.exe backend\app.py
 # 打开 http://127.0.0.1:8765/
 ```
@@ -81,7 +89,7 @@ outputs/
   REPORT.md                   # 最终评测报告
   RDL_ai.json                 # RDL_English.docx 的 AI 检测明细
   RDL_similarity.json         # RDL_English.docx 的查重明细
-  reports/                    # 后端运行时生成，清理后不存在
+  reports/                    # 示例报告及后端生成的检测记录
 
 RDL_English.docx              # 已修订测试文档
 Turnitin_2024_p05-12.pdf      # Turnitin AIW-2/AIR-1 技术白皮书
