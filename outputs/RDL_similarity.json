@@ -1,0 +1,180 @@
+{
+  "overall_similarity": 0.036294947639124116,
+  "band": "green",
+  "n_content_chars": 4539,
+  "matched_chars": 164.74276733398438,
+  "n_paragraphs": 34,
+  "n_sentences_scored": 61,
+  "n_refs_excluded": 11,
+  "n_quotes_excluded": 15,
+  "top_sources": [
+    {
+      "doc_id": "en_daigt_00016",
+      "source": "daigt_human",
+      "lang": "en",
+      "coverage": 0.022105658834372936,
+      "rank_score": 0.2527445681742777,
+      "rrf": 0.029631255487269532,
+      "algo_scores": {
+        "winnowing": 0.0,
+        "minhash": 0.0,
+        "tfidf": 0.509452223777771,
+        "dense": 0.8984684348106384
+      },
+      "n_sent_pairs": 3,
+      "n_spans": 3,
+      "title": "",
+      "preview": "Is a positive attitude key to success? Well, In my opinion I strongly agree, I believe a positive attitude will take you far in life and will let you accomplish many goals you've set for yourself. For",
+      "spans": [
+        {
+          "start": 394,
+          "end": 524,
+          "text": "I find it odd that I should be better off, on the reckoning of the people who are teaching me Spanish, for having done less of it.",
+          "type": "literal",
+          "similarity": 0.35,
+          "lex": 0.36715966018124513,
+          "sem": 0.8382220268249512,
+          "source_snippet": "That shouldn't bring you down that should be more motivation to do better because those are people who are jealous, people that are jealous of something you hav"
+        },
+        {
+          "start": 1176,
+          "end": 1234,
+          "text": "Two years at university are not so readily dispensed with.",
+          "type": "paraphrase",
+          "similarity": 0.7236994743347169,
+          "lex": 0.1559825309347482,
+          "sem": 0.9323699474334717,
+          "source_snippet": "He told me I could do three years but I would have to do two years in one, I didnt care if it would be more work all I was thinking of was graduating on time."
+        },
+        {
+          "start": 3577,
+          "end": 3659,
+          "text": "There is some irony in my being so keen to practise the one thing I know I can do.",
+          "type": "literal",
+          "similarity": 0.35,
+          "lex": 0.1710372220988273,
+          "sem": 0.8700701594352722,
+          "source_snippet": "Reading that article motivated me to set goals for my self and to keep on going, if she can accomplish her dream I can to."
+        }
+      ]
+    },
+    {
+      "doc_id": "en_atb_02737",
+      "source": "aigc_text_bank_human",
+      "lang": "en",
+      "coverage": 0.014189292166458402,
+      "rank_score": 0.19536997196458464,
+      "rrf": 0.016129032258064516,
+      "algo_scores": {
+        "winnowing": 0.0,
+        "minhash": 0.0,
+        "tfidf": 0.0,
+        "dense": 0.9059033989906311
+      },
+      "n_sent_pairs": 4,
+      "n_spans": 3,
+      "title": "",
+      "preview": "I am always nervous making airplane flights. What if I get the dates wrong? The times wrong? What if I accidentally make my flight for the week after school starts instead of the week before? What if ",
+      "spans": [
+        {
+          "start": 2440,
+          "end": 2476,
+          "text": "I might have had twice the practice.",
+          "type": "literal",
+          "similarity": 0.35,
+          "lex": 0.20031323433445378,
+          "sem": 0.8757995367050171,
+          "source_snippet": "And I could have sworn that those were the two flights that I made."
+        },
+        {
+          "start": 2846,
+          "end": 2884,
+          "text": "How am I to tell you it was yesterday?",
+          "type": "literal",
+          "similarity": 0.35,
+          "lex": 0.027777777777777776,
+          "sem": 0.8623231649398804,
+          "source_snippet": "And then this coming January, I thought I was in the clear."
+        },
+        {
+          "start": 3442,
+          "end": 3527,
+          "text": "What I am anxious to be asked, under the circumstances, is the Spanish for Wednesday.",
+          "type": "paraphrase",
+          "similarity": 0.5824293136596681,
+          "lex": 0.3208444739598739,
+          "sem": 0.9182429313659668,
+          "source_snippet": "WEDNESDAY??"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "start": 394,
+      "end": 524,
+      "text": "I find it odd that I should be better off, on the reckoning of the people who are teaching me Spanish, for having done less of it.",
+      "source_doc_id": "en_daigt_00016",
+      "type": "literal",
+      "similarity": 0.35
+    },
+    {
+      "start": 1176,
+      "end": 1234,
+      "text": "Two years at university are not so readily dispensed with.",
+      "source_doc_id": "en_daigt_00016",
+      "type": "paraphrase",
+      "similarity": 0.7236994743347169
+    },
+    {
+      "start": 2440,
+      "end": 2476,
+      "text": "I might have had twice the practice.",
+      "source_doc_id": "en_atb_02737",
+      "type": "literal",
+      "similarity": 0.35
+    },
+    {
+      "start": 2846,
+      "end": 2884,
+      "text": "How am I to tell you it was yesterday?",
+      "source_doc_id": "en_atb_02737",
+      "type": "literal",
+      "similarity": 0.35
+    },
+    {
+      "start": 3442,
+      "end": 3527,
+      "text": "What I am anxious to be asked, under the circumstances, is the Spanish for Wednesday.",
+      "source_doc_id": "en_atb_02737",
+      "type": "paraphrase",
+      "similarity": 0.5824293136596681
+    },
+    {
+      "start": 3577,
+      "end": 3659,
+      "text": "There is some irony in my being so keen to practise the one thing I know I can do.",
+      "source_doc_id": "en_daigt_00016",
+      "type": "literal",
+      "similarity": 0.35
+    }
+  ],
+  "candidates_considered": 10,
+  "query_chunks": 22,
+  "elapsed_s": 1.4757862091064453,
+  "params": {
+    "win_k": 5,
+    "win_w": 4,
+    "min_match_chars": 10,
+    "exclude_quotes": true,
+    "exclude_references": true
+  },
+  "file": "RDL_English.docx",
+  "db_docs": 30547,
+  "algorithms": [
+    "winnowing",
+    "minhash",
+    "tfidf",
+    "dense"
+  ]
+}

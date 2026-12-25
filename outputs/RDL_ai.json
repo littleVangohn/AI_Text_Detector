@@ -1,0 +1,1711 @@
+{
+  "file": "RDL_English.docx",
+  "lang": "en",
+  "length": {
+    "value": 1059,
+    "unit": "words",
+    "latin_words": 1059,
+    "cjk_chars": 0
+  },
+  "n_paragraphs_total": 34,
+  "n_paragraphs_scored": 23,
+  "n_reference_paragraphs": 11,
+  "n_sentences": 57,
+  "n_windows": 61,
+  "headline_ai_prob": 0.24320213531631596,
+  "ai_sentence_share": 0.0,
+  "n_flagged_sentences": 0,
+  "turnitin_style_flagged": false,
+  "verdict_label": "Human",
+  "reliable": true,
+  "thresholds": {
+    "sentence": 0.9555395245552063,
+    "doc_share": 0.2,
+    "temperature": 1.0874479360047178,
+    "max_len": 256,
+    "max_window_sentences": 8
+  },
+  "paragraphs": [
+    {
+      "index": 1,
+      "heading": false,
+      "score": 0.22409196197986603,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "人工",
+      "text": "When Learning Becomes a Business: A Critical Examination of the Commercialisation of Language Education through Duolingo",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "index": 2,
+      "heading": true,
+      "score": 0.19063881784677505,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "标题",
+      "text": "Ten minutes of Spanish",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "index": 3,
+      "heading": false,
+      "score": 0.21163716446608305,
+      "flagged_share": 0.0,
+      "n_sentences": 2,
+      "label": "人工",
+      "text": "Suppose it is ten to twelve at night and I have just remembered that I have yet to do my Spanish on Duolingo. I can go over an exercise I know I can finish by midnight or have another go at a point of grammar which has been bothering me all week.",
+      "sentence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "index": 4,
+      "heading": false,
+      "score": 0.22099495381690265,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "I find it odd that I should be better off, on the reckoning of the people who are teaching me Spanish, for having done less of it. I might, admittedly, have done none at all had I not wanted to keep my streak. What interests me about the argument of Decuypere et al. (2021) is the extent to which, in providing me with the means of studying when I please, a platform acquires a say in what I study and when.",
+      "sentence_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "index": 5,
+      "heading": true,
+      "score": 0.21924846805632114,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "标题",
+      "text": "Access to language tuition",
+      "sentence_indices": [
+        7
+      ]
+    },
+    {
+      "index": 6,
+      "heading": false,
+      "score": 0.22430977481122635,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "I doubt if I should ever have enrolled for an evening class which met at ten to twelve. I can, however, do a Spanish lesson at that hour quite free of charge. The 225 adults in Jiang et al. (2021) who had completed a beginners’ course in French or Spanish did about as well in reading and listening as university students after four semesters.",
+      "sentence_indices": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "index": 7,
+      "heading": false,
+      "score": 0.2924328320970138,
+      "flagged_share": 0.0,
+      "n_sentences": 4,
+      "label": "人工",
+      "text": "Two years at university are not so readily dispensed with. Someone who gave up last night would scarcely appear in a study restricted to those who finished. UNESCO (2023) makes a strong case for study fitted around working hours. What remains unknown is how many starters managed to fit it in.",
+      "sentence_indices": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "index": 8,
+      "heading": false,
+      "score": 0.3589876234547188,
+      "flagged_share": 0.0,
+      "n_sentences": 4,
+      "label": "人工",
+      "text": "Were I to give up the course tonight, Duolingo would lose a prospective subscriber and an advertiser would have one fewer person to whom to show an advert. I have some difficulty, therefore, with the suggestion that, in taking the course free of charge, I stand outside the commercial arrangements described in Duolingo’s annual report (2025a) and letter to shareholders (2025b). How far do these arrangements bear on the Spanish that is actually learned? Sefton-Green (2022) treats the platform itself as a teaching device.",
+      "sentence_indices": [
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "index": 9,
+      "heading": false,
+      "score": 0.36837206641212106,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "人工",
+      "text": "Reading, listening and speaking",
+      "sentence_indices": [
+        19
+      ]
+    },
+    {
+      "index": 10,
+      "heading": false,
+      "score": 0.284518923366531,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "As a shareholder I might be interested in how many people use Duolingo each day. As a student of Spanish I should like to know whether I could follow a conversation between two people I had never heard speak before. Biesta (2009) puts the question of educational purpose before questions of measurement.",
+      "sentence_indices": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "index": 11,
+      "heading": false,
+      "score": 0.14990428006766657,
+      "flagged_share": 0.0,
+      "n_sentences": 4,
+      "label": "人工",
+      "text": "Had I taken twice as long as you to finish the course, which of us would you expect to have done better? I might have had twice the practice. I might equally have had to listen to everything twice. Among the 225 who finished, neither reading nor listening scores correlated significantly with time spent on the course (Jiang et al., 2021).",
+      "sentence_indices": [
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "index": 12,
+      "heading": false,
+      "score": 0.16143482903682507,
+      "flagged_share": 0.0,
+      "n_sentences": 5,
+      "label": "人工",
+      "text": "Take ‘I went to the bank’. I can supply ‘Fui al banco’ as often as I am asked for it. Suppose, however, that you have gathered from what I said that I went this morning. How am I to tell you it was yesterday? I could get a good deal of practice in two of the activities which figure prominently in the 35 studies reviewed by Shortt et al. (2023), repetition and translation, without once having to put you right.",
+      "sentence_indices": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "index": 13,
+      "heading": false,
+      "score": 0.19953173119574785,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "人工",
+      "text": "‘Fui’ or ‘iba’?",
+      "sentence_indices": [
+        32
+      ]
+    },
+    {
+      "index": 14,
+      "heading": false,
+      "score": 0.21089725795068912,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "Suppose, for the sake of argument, that I can earn as many points in two minutes by going over the names of the days of the week as I can in ten by sorting out when to use ‘fui’ and when to use ‘iba’. If I am a few points short of overtaking somebody in my league, which am I going to do? I knew the days of the week when I sat down.",
+      "sentence_indices": [
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "index": 15,
+      "heading": false,
+      "score": 0.21015022115574944,
+      "flagged_share": 0.0,
+      "n_sentences": 5,
+      "label": "人工",
+      "text": "What I am anxious to be asked, under the circumstances, is the Spanish for Wednesday. I am quite willing to be asked it several times. There is some irony in my being so keen to practise the one thing I know I can do. In the interviews with 15 users and the nine years’ worth of forum material examined by Hadi Mogavi et al. (2022) there are instances of learners coming to value the rewards for their own sake. Whether I should still care to do the exercise once the points were withdrawn is a rather different question (Deci et al., 1999).",
+      "sentence_indices": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "index": 16,
+      "heading": false,
+      "score": 0.22706296191861233,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "In an A/B test of the sort Duolingo (2025a) describes, half of us might be left to remember our Spanish unaided and the other half sent a reminder before midnight. How many in each group came back next day? How many, a week later, could give an account in Spanish of what they had done the previous day?",
+      "sentence_indices": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "index": 17,
+      "heading": true,
+      "score": 0.2414975706487894,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "标题",
+      "text": "A partner for conversation",
+      "sentence_indices": [
+        44
+      ]
+    },
+    {
+      "index": 18,
+      "heading": false,
+      "score": 0.2047622907285889,
+      "flagged_share": 0.0,
+      "n_sentences": 4,
+      "label": "人工",
+      "text": "An account of my day presupposes somebody to hear it. Had I a Spanish-speaking flatmate I could try out ‘fui al banco’ over breakfast. Without such a person, Duolingo would have to supply the listener, at a price. In 2024 the answer was the price of a premium subscription, and the somebody was an AI character on Video Call (Duolingo, 2025b).",
+      "sentence_indices": [
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "index": 19,
+      "heading": false,
+      "score": 0.20299436586598554,
+      "flagged_share": 0.0,
+      "n_sentences": 2,
+      "label": "人工",
+      "text": "I could offer help with English in exchange for help with Spanish. The difficulty is timing: ten to twelve is late to ring a stranger on the off chance that I am home from work and feel like talking.",
+      "sentence_indices": [
+        49,
+        50
+      ]
+    },
+    {
+      "index": 20,
+      "heading": false,
+      "score": 0.27308776763812553,
+      "flagged_share": 0.0,
+      "n_sentences": 3,
+      "label": "人工",
+      "text": "Tomorrow’s cancellation would not affect breakfast. It would affect Video Call, which is currently the sole setting in which I speak Spanish. The subscription thus buys convenience in one case and the entire opportunity to speak in the other (UNESCO, 2023).",
+      "sentence_indices": [
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "index": 21,
+      "heading": true,
+      "score": 0.2955673299729824,
+      "flagged_share": 0.0,
+      "n_sentences": 1,
+      "label": "标题",
+      "text": "Thirty days of lessons",
+      "sentence_indices": [
+        54
+      ]
+    },
+    {
+      "index": 22,
+      "heading": false,
+      "score": 0.35510813082483683,
+      "flagged_share": 0.0,
+      "n_sentences": 2,
+      "label": "人工",
+      "text": "A friend to whom I had been boasting of my thirty days of Spanish might reasonably ask me what I did yesterday. I could understand every word of her question and still have to look up the past tense of ‘ir’ before I could begin to tell her about the bank.",
+      "sentence_indices": [
+        55,
+        56
+      ]
+    },
+    {
+      "index": 23,
+      "heading": false,
+      "score": 0.314600688423777,
+      "flagged_share": 0.0,
+      "n_sentences": 4,
+      "label": "人工",
+      "text": "I should like to see Duolingo’s figures for daily use accompanied by the results of a modest enquiry. How many of us could tell her where we went and put her right if she misunderstood us? I would want the results for each subscription tier and some idea of who had somebody to talk to at home. If, as Biesta (2009) argues, we begin with the purpose of the course, the cost of getting that far is part of the cost of learning Spanish.",
+      "sentence_indices": [
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "index": 24,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "References",
+      "sentence_indices": []
+    },
+    {
+      "index": 25,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Biesta, G. (2009) ‘Good education in an age of measurement: On the need to reconnect with the question of purpose in education’, Educational Assessment, Evaluation and Accountability, 21(1), pp. 33–46. https://doi.org/10.1007/s11092-008-9064-9.",
+      "sentence_indices": []
+    },
+    {
+      "index": 26,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Deci, E.L., Koestner, R. and Ryan, R.M. (1999) ‘A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation’, Psychological Bulletin, 125(6), pp. 627–668. https://doi.org/10.1037/0033-2909.125.6.627.",
+      "sentence_indices": []
+    },
+    {
+      "index": 27,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Decuypere, M., Grimaldi, E. and Landri, P. (2021) ‘Introduction: Critical studies of digital education platforms’, Critical Studies in Education, 62(1), pp. 1–16. https://doi.org/10.1080/17508487.2020.1866050.",
+      "sentence_indices": []
+    },
+    {
+      "index": 28,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Duolingo (2025a) Annual report for the fiscal year ended December 31, 2024 (Form 10-K). Available at:   https://www.sec.gov/Archives/edgar/data/1562088/000156208825000042/duol-20241231.htm",
+      "sentence_indices": []
+    },
+    {
+      "index": 29,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Duolingo (2025b) Q4/FY 2024 shareholder letter. Available at: https://www.sec.gov/Archives/edgar/data/1562088/000156208825000039/q4fy24duolingo12-31x24shar.htm",
+      "sentence_indices": []
+    },
+    {
+      "index": 30,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Hadi Mogavi, R., Guo, B., Zhang, Y., Haq, E.-U., Hui, P. and Ma, X. (2022) ‘When gamification spoils your learning: A qualitative case study of gamification misuse in a language-learning app’, Proceedings of the Ninth ACM Conference on Learning @ Scale, pp. 175–188. https://doi.org/10.1145/3491140.3528274.",
+      "sentence_indices": []
+    },
+    {
+      "index": 31,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Jiang, X., Rollinson, J., Plonsky, L., Gustafson, E. and Pajak, B. (2021) ‘Evaluating the reading and listening outcomes of beginning-level Duolingo courses’, Foreign Language Annals, 54(4), pp. 974– 1002. https://doi.org/10.1111/flan.12600.",
+      "sentence_indices": []
+    },
+    {
+      "index": 32,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Sefton-Green, J. (2022) ‘Towards platform pedagogies: Why thinking about digital platforms as pedagogic devices might be useful’, Discourse: Studies in the Cultural Politics of Education, 43(6), pp. 899–911. https://doi.org/10.1080/01596306.2021.1919999.",
+      "sentence_indices": []
+    },
+    {
+      "index": 33,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "Shortt, M., Tilak, S., Kuznetcova, I., Martens, B. and Akinkuolie, B. (2023) ‘Gamification in mobile-assisted language learning: A systematic review of Duolingo literature from public release of 2012 to early 2020’, Computer Assisted Language Learning, 36(3), pp. 517–554. https://doi.org/10.1080/09588221.2021.1933540.",
+      "sentence_indices": []
+    },
+    {
+      "index": 34,
+      "heading": false,
+      "score": null,
+      "flagged_share": null,
+      "n_sentences": 0,
+      "label": "参考文献",
+      "text": "UNESCO (2023) Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. Available at: https://doi.org/10.54676/HABJ1624",
+      "sentence_indices": []
+    }
+  ],
+  "sentences": [
+    {
+      "pidx": 0,
+      "text": "When Learning Becomes a Business: A Critical Examination of the Commercialisation of Language Education through Duolingo",
+      "tokens": 21,
+      "heading": false,
+      "score": 0.22409196197986603,
+      "flagged": false
+    },
+    {
+      "pidx": 1,
+      "text": "Ten minutes of Spanish",
+      "tokens": 4,
+      "heading": true,
+      "score": 0.19063881784677505,
+      "flagged": false
+    },
+    {
+      "pidx": 2,
+      "text": "Suppose it is ten to twelve at night and I have just remembered that I have yet to do my Spanish on Duolingo.",
+      "tokens": 26,
+      "heading": false,
+      "score": 0.21339885890483856,
+      "flagged": false
+    },
+    {
+      "pidx": 2,
+      "text": "I can go over an exercise I know I can finish by midnight or have another go at a point of grammar which has been bothering me all week.",
+      "tokens": 30,
+      "heading": false,
+      "score": 0.2101103626191616,
+      "flagged": false
+    },
+    {
+      "pidx": 3,
+      "text": "I find it odd that I should be better off, on the reckoning of the people who are teaching me Spanish, for having done less of it.",
+      "tokens": 30,
+      "heading": false,
+      "score": 0.2123780220746994,
+      "flagged": false
+    },
+    {
+      "pidx": 3,
+      "text": "I might, admittedly, have done none at all had I not wanted to keep my streak.",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.22220501552025476,
+      "flagged": false
+    },
+    {
+      "pidx": 3,
+      "text": "What interests me about the argument of Decuypere et al. (2021) is the extent to which, in providing me with the means of studying when I please, a platform acquires a say in what I study and when.",
+      "tokens": 50,
+      "heading": false,
+      "score": 0.22570528941495077,
+      "flagged": false
+    },
+    {
+      "pidx": 4,
+      "text": "Access to language tuition",
+      "tokens": 4,
+      "heading": true,
+      "score": 0.21924846805632114,
+      "flagged": false
+    },
+    {
+      "pidx": 5,
+      "text": "I doubt if I should ever have enrolled for an evening class which met at ten to twelve.",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.23226476088166237,
+      "flagged": false
+    },
+    {
+      "pidx": 5,
+      "text": "I can, however, do a Spanish lesson at that hour quite free of charge.",
+      "tokens": 17,
+      "heading": false,
+      "score": 0.235593032091856,
+      "flagged": false
+    },
+    {
+      "pidx": 5,
+      "text": "The 225 adults in Jiang et al. (2021) who had completed a beginners’ course in French or Spanish did about as well in reading and listening as university students after four semesters.",
+      "tokens": 43,
+      "heading": false,
+      "score": 0.21633395832031965,
+      "flagged": false
+    },
+    {
+      "pidx": 6,
+      "text": "Two years at university are not so readily dispensed with.",
+      "tokens": 11,
+      "heading": false,
+      "score": 0.2508308654651046,
+      "flagged": false
+    },
+    {
+      "pidx": 6,
+      "text": "Someone who gave up last night would scarcely appear in a study restricted to those who finished.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.2803306197747588,
+      "flagged": false
+    },
+    {
+      "pidx": 6,
+      "text": "UNESCO (2023) makes a strong case for study fitted around working hours.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.31205358635634184,
+      "flagged": false
+    },
+    {
+      "pidx": 6,
+      "text": "What remains unknown is how many starters managed to fit it in.",
+      "tokens": 13,
+      "heading": false,
+      "score": 0.3172242073342204,
+      "flagged": false
+    },
+    {
+      "pidx": 7,
+      "text": "Were I to give up the course tonight, Duolingo would lose a prospective subscriber and an advertiser would have one fewer person to whom to show an advert.",
+      "tokens": 32,
+      "heading": false,
+      "score": 0.3343884376809001,
+      "flagged": false
+    },
+    {
+      "pidx": 7,
+      "text": "I have some difficulty, therefore, with the suggestion that, in taking the course free of charge, I stand outside the commercial arrangements described in Duolingo’s annual report (2025a) and letter to shareholders (2025b).",
+      "tokens": 53,
+      "heading": false,
+      "score": 0.34004711639136076,
+      "flagged": false
+    },
+    {
+      "pidx": 7,
+      "text": "How far do these arrangements bear on the Spanish that is actually learned?",
+      "tokens": 14,
+      "heading": false,
+      "score": 0.400057720951736,
+      "flagged": false
+    },
+    {
+      "pidx": 7,
+      "text": "Sefton-Green (2022) treats the platform itself as a teaching device.",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.42298969998955727,
+      "flagged": false
+    },
+    {
+      "pidx": 8,
+      "text": "Reading, listening and speaking",
+      "tokens": 5,
+      "heading": false,
+      "score": 0.36837206641212106,
+      "flagged": false
+    },
+    {
+      "pidx": 9,
+      "text": "As a shareholder I might be interested in how many people use Duolingo each day.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.3283881419338286,
+      "flagged": false
+    },
+    {
+      "pidx": 9,
+      "text": "As a student of Spanish I should like to know whether I could follow a conversation between two people I had never heard speak before.",
+      "tokens": 26,
+      "heading": false,
+      "score": 0.27623762050643563,
+      "flagged": false
+    },
+    {
+      "pidx": 9,
+      "text": "Biesta (2009) puts the question of educational purpose before questions of measurement.",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.25429092021659017,
+      "flagged": false
+    },
+    {
+      "pidx": 10,
+      "text": "Had I taken twice as long as you to finish the course, which of us would you expect to have done better?",
+      "tokens": 24,
+      "heading": false,
+      "score": 0.22397819301113486,
+      "flagged": false
+    },
+    {
+      "pidx": 10,
+      "text": "I might have had twice the practice.",
+      "tokens": 8,
+      "heading": false,
+      "score": 0.18494488392025232,
+      "flagged": false
+    },
+    {
+      "pidx": 10,
+      "text": "I might equally have had to listen to everything twice.",
+      "tokens": 11,
+      "heading": false,
+      "score": 0.11267122812569141,
+      "flagged": false
+    },
+    {
+      "pidx": 10,
+      "text": "Among the 225 who finished, neither reading nor listening scores correlated significantly with time spent on the course (Jiang et al., 2021).",
+      "tokens": 33,
+      "heading": false,
+      "score": 0.09994866885244846,
+      "flagged": false
+    },
+    {
+      "pidx": 11,
+      "text": "Take ‘I went to the bank’.",
+      "tokens": 8,
+      "heading": false,
+      "score": 0.12772779120132327,
+      "flagged": false
+    },
+    {
+      "pidx": 11,
+      "text": "I can supply ‘Fui al banco’ as often as I am asked for it.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.15140566928312182,
+      "flagged": false
+    },
+    {
+      "pidx": 11,
+      "text": "Suppose, however, that you have gathered from what I said that I went this morning.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.1649063597433269,
+      "flagged": false
+    },
+    {
+      "pidx": 11,
+      "text": "How am I to tell you it was yesterday?",
+      "tokens": 10,
+      "heading": false,
+      "score": 0.16262289928272367,
+      "flagged": false
+    },
+    {
+      "pidx": 11,
+      "text": "I could get a good deal of practice in two of the activities which figure prominently in the 35 studies reviewed by Shortt et al. (2023), repetition and translation, without once having to put you right.",
+      "tokens": 47,
+      "heading": false,
+      "score": 0.16943084867671132,
+      "flagged": false
+    },
+    {
+      "pidx": 12,
+      "text": "‘Fui’ or ‘iba’?",
+      "tokens": 8,
+      "heading": false,
+      "score": 0.19953173119574785,
+      "flagged": false
+    },
+    {
+      "pidx": 13,
+      "text": "Suppose, for the sake of argument, that I can earn as many points in two minutes by going over the names of the days of the week as I can in ten by sorting out when to use ‘fui’ and when to use ‘iba’.",
+      "tokens": 51,
+      "heading": false,
+      "score": 0.2073909416794777,
+      "flagged": false
+    },
+    {
+      "pidx": 13,
+      "text": "If I am a few points short of overtaking somebody in my league, which am I going to do?",
+      "tokens": 21,
+      "heading": false,
+      "score": 0.22259727865457535,
+      "flagged": false
+    },
+    {
+      "pidx": 13,
+      "text": "I knew the days of the week when I sat down.",
+      "tokens": 12,
+      "heading": false,
+      "score": 0.20532406587153673,
+      "flagged": false
+    },
+    {
+      "pidx": 14,
+      "text": "What I am anxious to be asked, under the circumstances, is the Spanish for Wednesday.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.1831929674372077,
+      "flagged": false
+    },
+    {
+      "pidx": 14,
+      "text": "I am quite willing to be asked it several times.",
+      "tokens": 11,
+      "heading": false,
+      "score": 0.19084593933075666,
+      "flagged": false
+    },
+    {
+      "pidx": 14,
+      "text": "There is some irony in my being so keen to practise the one thing I know I can do.",
+      "tokens": 20,
+      "heading": false,
+      "score": 0.2121041715145111,
+      "flagged": false
+    },
+    {
+      "pidx": 14,
+      "text": "In the interviews with 15 users and the nine years’ worth of forum material examined by Hadi Mogavi et al. (2022) there are instances of learners coming to value the rewards for their own sake.",
+      "tokens": 46,
+      "heading": false,
+      "score": 0.2232632515951991,
+      "flagged": false
+    },
+    {
+      "pidx": 14,
+      "text": "Whether I should still care to do the exercise once the points were withdrawn is a rather different question (Deci et al., 1999).",
+      "tokens": 31,
+      "heading": false,
+      "score": 0.21193406824022532,
+      "flagged": false
+    },
+    {
+      "pidx": 15,
+      "text": "In an A/B test of the sort Duolingo (2025a) describes, half of us might be left to remember our Spanish unaided and the other half sent a reminder before midnight.",
+      "tokens": 43,
+      "heading": false,
+      "score": 0.2200115481391549,
+      "flagged": false
+    },
+    {
+      "pidx": 15,
+      "text": "How many in each group came back next day?",
+      "tokens": 10,
+      "heading": false,
+      "score": 0.2214120039716363,
+      "flagged": false
+    },
+    {
+      "pidx": 15,
+      "text": "How many, a week later, could give an account in Spanish of what they had done the previous day?",
+      "tokens": 22,
+      "heading": false,
+      "score": 0.24341388791799545,
+      "flagged": false
+    },
+    {
+      "pidx": 16,
+      "text": "A partner for conversation",
+      "tokens": 4,
+      "heading": true,
+      "score": 0.2414975706487894,
+      "flagged": false
+    },
+    {
+      "pidx": 17,
+      "text": "An account of my day presupposes somebody to hear it.",
+      "tokens": 12,
+      "heading": false,
+      "score": 0.2259436585009098,
+      "flagged": false
+    },
+    {
+      "pidx": 17,
+      "text": "Had I a Spanish-speaking flatmate I could try out ‘fui al banco’ over breakfast.",
+      "tokens": 21,
+      "heading": false,
+      "score": 0.21176504716277122,
+      "flagged": false
+    },
+    {
+      "pidx": 17,
+      "text": "Without such a person, Duolingo would have to supply the listener, at a price.",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.20336869917809963,
+      "flagged": false
+    },
+    {
+      "pidx": 17,
+      "text": "In 2024 the answer was the price of a premium subscription, and the somebody was an AI character on Video Call (Duolingo, 2025b).",
+      "tokens": 38,
+      "heading": false,
+      "score": 0.1949002891778946,
+      "flagged": false
+    },
+    {
+      "pidx": 18,
+      "text": "I could offer help with English in exchange for help with Spanish.",
+      "tokens": 13,
+      "heading": false,
+      "score": 0.20023953169584274,
+      "flagged": false
+    },
+    {
+      "pidx": 18,
+      "text": "The difficulty is timing: ten to twelve is late to ring a stranger on the off chance that I am home from work and feel like talking.",
+      "tokens": 29,
+      "heading": false,
+      "score": 0.20422929152846336,
+      "flagged": false
+    },
+    {
+      "pidx": 19,
+      "text": "Tomorrow’s cancellation would not affect breakfast.",
+      "tokens": 9,
+      "heading": false,
+      "score": 0.21744615957140923,
+      "flagged": false
+    },
+    {
+      "pidx": 19,
+      "text": "It would affect Video Call, which is currently the sole setting in which I speak Spanish.",
+      "tokens": 18,
+      "heading": false,
+      "score": 0.26877211406826973,
+      "flagged": false
+    },
+    {
+      "pidx": 19,
+      "text": "The subscription thus buys convenience in one case and the entire opportunity to speak in the other (UNESCO, 2023).",
+      "tokens": 26,
+      "heading": false,
+      "score": 0.29533608444035053,
+      "flagged": false
+    },
+    {
+      "pidx": 20,
+      "text": "Thirty days of lessons",
+      "tokens": 4,
+      "heading": true,
+      "score": 0.2955673299729824,
+      "flagged": false
+    },
+    {
+      "pidx": 21,
+      "text": "A friend to whom I had been boasting of my thirty days of Spanish might reasonably ask me what I did yesterday.",
+      "tokens": 23,
+      "heading": false,
+      "score": 0.33725240640342236,
+      "flagged": false
+    },
+    {
+      "pidx": 21,
+      "text": "I could understand every word of her question and still have to look up the past tense of ‘ir’ before I could begin to tell her about the bank.",
+      "tokens": 32,
+      "heading": false,
+      "score": 0.36794193275272846,
+      "flagged": false
+    },
+    {
+      "pidx": 22,
+      "text": "I should like to see Duolingo’s figures for daily use accompanied by the results of a modest enquiry.",
+      "tokens": 23,
+      "heading": false,
+      "score": 0.356478787958622,
+      "flagged": false
+    },
+    {
+      "pidx": 22,
+      "text": "How many of us could tell her where we went and put her right if she misunderstood us?",
+      "tokens": 19,
+      "heading": false,
+      "score": 0.34235383197665215,
+      "flagged": false
+    },
+    {
+      "pidx": 22,
+      "text": "I would want the results for each subscription tier and some idea of who had somebody to talk to at home.",
+      "tokens": 22,
+      "heading": false,
+      "score": 0.3223495129495859,
+      "flagged": false
+    },
+    {
+      "pidx": 22,
+      "text": "If, as Biesta (2009) argues, we begin with the purpose of the course, the cost of getting that far is part of the cost of learning Spanish.",
+      "tokens": 37,
+      "heading": false,
+      "score": 0.2697093328461051,
+      "flagged": false
+    }
+  ],
+  "windows": [
+    {
+      "sentence_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "prob": 0.22409196197986603
+    },
+    {
+      "sentence_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "prob": 0.15718567371368408
+    },
+    {
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "prob": 0.2589189410209656
+    },
+    {
+      "sentence_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prob": 0.20024487376213074
+    },
+    {
+      "sentence_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "prob": 0.22144865989685059
+    },
+    {
+      "sentence_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "prob": 0.2713399827480316
+    },
+    {
+      "sentence_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "prob": 0.24670693278312683
+    },
+    {
+      "sentence_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "prob": 0.1740507185459137
+    },
+    {
+      "sentence_indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "prob": 0.3282223045825958
+    },
+    {
+      "sentence_indices": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "prob": 0.18381184339523315
+    },
+    {
+      "sentence_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "prob": 0.10484635084867477
+    },
+    {
+      "sentence_indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "prob": 0.47622013092041016
+    },
+    {
+      "sentence_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "prob": 0.4574466943740845
+    },
+    {
+      "sentence_indices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "prob": 0.5251237154006958
+    },
+    {
+      "sentence_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "prob": 0.2880719006061554
+    },
+    {
+      "sentence_indices": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "prob": 0.3113645613193512
+    },
+    {
+      "sentence_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "prob": 0.37349173426628113
+    },
+    {
+      "sentence_indices": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "prob": 0.6638966798782349
+    },
+    {
+      "sentence_indices": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "prob": 0.2883021831512451
+    },
+    {
+      "sentence_indices": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "prob": 0.039279062300920486
+    },
+    {
+      "sentence_indices": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "prob": 0.13757529854774475
+    },
+    {
+      "sentence_indices": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "prob": 0.10791954398155212
+    },
+    {
+      "sentence_indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "prob": 0.11249829828739166
+    },
+    {
+      "sentence_indices": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "prob": 0.06886274367570877
+    },
+    {
+      "sentence_indices": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "prob": 0.06122526153922081
+    },
+    {
+      "sentence_indices": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "prob": 0.08570743352174759
+    },
+    {
+      "sentence_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "prob": 0.1865217089653015
+    },
+    {
+      "sentence_indices": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "prob": 0.26151204109191895
+    },
+    {
+      "sentence_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "prob": 0.3269983232021332
+    },
+    {
+      "sentence_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "prob": 0.21592506766319275
+    },
+    {
+      "sentence_indices": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "prob": 0.09423061460256577
+    },
+    {
+      "sentence_indices": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "prob": 0.12332633882761002
+    },
+    {
+      "sentence_indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "prob": 0.30203232169151306
+    },
+    {
+      "sentence_indices": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "prob": 0.1485811173915863
+    },
+    {
+      "sentence_indices": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "prob": 0.30817240476608276
+    },
+    {
+      "sentence_indices": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "prob": 0.12332633882761002
+    },
+    {
+      "sentence_indices": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "prob": 0.14994953572750092
+    },
+    {
+      "sentence_indices": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "prob": 0.2771488428115845
+    },
+    {
+      "sentence_indices": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "prob": 0.2642964720726013
+    },
+    {
+      "sentence_indices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "prob": 0.212598979473114
+    },
+    {
+      "sentence_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "prob": 0.21139885485172272
+    },
+    {
+      "sentence_indices": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "prob": 0.21320095658302307
+    },
+    {
+      "sentence_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prob": 0.31937605142593384
+    },
+    {
+      "sentence_indices": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "prob": 0.2993414103984833
+    },
+    {
+      "sentence_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "prob": 0.13461899757385254
+    },
+    {
+      "sentence_indices": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "prob": 0.15271754562854767
+    },
+    {
+      "sentence_indices": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "prob": 0.15086758136749268
+    },
+    {
+      "sentence_indices": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "prob": 0.14542819559574127
+    },
+    {
+      "sentence_indices": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "prob": 0.1436515748500824
+    },
+    {
+      "sentence_indices": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "prob": 0.2559148967266083
+    },
+    {
+      "sentence_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "prob": 0.3512941300868988
+    },
+    {
+      "sentence_indices": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "prob": 0.40507635474205017
+    },
+    {
+      "sentence_indices": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "prob": 0.5452266335487366
+    },
+    {
+      "sentence_indices": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "prob": 0.3652293086051941
+    },
+    {
+      "sentence_indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "prob": 0.15271754562854767
+    },
+    {
+      "sentence_indices": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "prob": 0.47890880703926086
+    },
+    {
+      "sentence_indices": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "prob": 0.38916778564453125
+    },
+    {
+      "sentence_indices": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "prob": 0.1642097383737564
+    },
+    {
+      "sentence_indices": [
+        58,
+        59,
+        60
+      ],
+      "prob": 0.23829448223114014
+    },
+    {
+      "sentence_indices": [
+        59,
+        60
+      ],
+      "prob": 0.24504180252552032
+    },
+    {
+      "sentence_indices": [
+        60
+      ],
+      "prob": 0.12410519272089005
+    }
+  ]
+}
