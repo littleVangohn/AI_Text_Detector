@@ -9,7 +9,7 @@
 在 Windows 上安装依赖并构建网页前端：
 
 ```powershell
-python -m venv .venv
+py -3.13 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 npm --prefix frontend ci
 npm --prefix frontend run build
